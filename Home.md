@@ -2,4 +2,4 @@
 
 **Welcome to the Intervention Engine wiki!**
 
-Please choose a category from the left sidebar.
+Please choose a page from the left sidebar.
